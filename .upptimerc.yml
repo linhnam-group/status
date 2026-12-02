@@ -16,6 +16,8 @@ sites:
     url: https://linhnam.store/vi/
   - name: linhnamcosmos.capital — Lĩnh Nam Cosmos
     url: https://linhnamcosmos.capital/vi/
+  - name: masterclub.capital — The Master Club · FUDUBANK
+    url: https://masterclub.capital/vi/
 
 status-website:
   baseUrl: /status
